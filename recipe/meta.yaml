@@ -3,7 +3,7 @@
 
 package:
   name: r-poorman
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6f48194fcdc0dbbb080f8ac61589871f7c0dc557dc31d3278b97d54f8e606fde
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
